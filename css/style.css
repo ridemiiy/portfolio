@@ -1,0 +1,629 @@
+/*=========================================
+    GOOGLE FONT
+=========================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+/*=========================================
+    RESET
+=========================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#f7f4f2;
+
+    color:#2a2a2a;
+
+    overflow-x:hidden;
+
+}
+
+img{
+
+    max-width:100%;
+
+    display:block;
+
+}
+
+a{
+
+    text-decoration:none;
+
+}
+
+.container{
+
+    width:1320px;
+
+    max-width:92%;
+
+    margin:auto;
+
+}
+
+/*=========================================
+            HERO
+=========================================*/
+
+.hero{
+
+    padding:35px 0 20px;
+
+    position:relative;
+
+}
+
+.hero-content{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+/*=========================================
+            LEFT
+=========================================*/
+
+.hero-left{
+
+    width:48%;
+
+}
+
+.hello{
+    font-size:15px !important;
+    margin-bottom:8px;
+    color:#555;
+}
+
+.hero-left h1{
+    font-family:'Playfair Display',serif;
+    font-size:46px !important;
+    line-height:1.05;
+    margin-bottom:15px;
+    color:#8b1019;
+}
+
+.hero-left h2{
+    font-size:16px !important;
+    letter-spacing:2px;
+    margin-bottom:18px;
+}
+
+.description{
+    font-size:14px !important;
+    line-height:1.6;
+    width:420px;
+    color:#555;
+    margin-bottom:25px;
+}
+
+/*=========================================
+        SOCIAL
+=========================================*/
+
+.social{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.social i{
+
+    width:48px;
+
+    height:48px;
+
+    background:#8b1019;
+
+    color:#fff;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    font-size:20px;
+
+    transition:.3s;
+
+}
+
+.social i:hover{
+
+    transform:translateY(-5px);
+
+    background:#a01520;
+
+}
+
+.btn{
+
+    margin-left:15px;
+
+    background:#8b1019;
+
+    color:#fff;
+
+    padding:14px 30px;
+
+    border-radius:40px;
+
+    font-size:15px;
+
+    font-weight:500;
+
+    transition:.35s;
+
+}
+
+.btn:hover{
+
+    background:#a01520;
+
+    box-shadow:0 15px 35px rgba(139,16,25,.25);
+
+}
+
+/*=========================================
+        PHOTO
+=========================================*/
+
+.hero-right{
+
+    width:46%;
+
+    height:560px;
+
+    position:relative;
+
+}
+
+.circle{
+
+    position:absolute;
+
+    width:470px;
+
+    height:470px;
+
+    background:#ece8e5;
+
+    border-radius:50%;
+
+    right:40px;
+
+    top:15px;
+
+}
+
+.red-circle{
+
+    position:absolute;
+
+    width:220px;
+
+    height:360px;
+
+    background:#8b1019;
+
+    border-radius:220px;
+
+    right:15px;
+
+    top:95px;
+
+}
+
+.leaf{
+
+    position:absolute;
+
+    width:250px;
+
+    height:330px;
+
+    right:-40px;
+
+    top:150px;
+
+}
+
+.hero-right img{
+
+    position:absolute;
+
+    bottom:0;
+
+    left:85px;
+
+    width:365px;
+
+    z-index:10;
+
+    object-fit:contain;
+
+}
+
+/*=========================================
+        CARDS
+=========================================*/
+
+.cards{
+
+    margin-top:10px;
+
+    margin-bottom:70px;
+
+}
+
+.cards-grid{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:18px;
+}
+.card{
+
+    flex:1;
+
+    background:#fff;
+
+    border-radius:24px;
+
+    padding:22px;
+
+    min-height:240px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.card .icon{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    background:#f8efe4;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#8b1019;
+
+    font-size:26px;
+
+    margin-bottom:18px;
+
+}
+
+.card h3{
+
+    font-size:19px;
+
+    font-weight:600;
+
+    margin-bottom:12px;
+
+    white-space:nowrap;
+
+}
+
+.card p{
+
+    font-size:14px;
+
+    line-height:1.7;
+
+    color:#666;
+
+}
+/*=========================================
+            SKILLS
+=========================================*/
+
+.skills{
+    padding:20px 0 80px;
+}
+
+.skills .container{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:70px;
+}
+
+.skills-left{
+    width:32%;
+}
+
+.skills-left h2{
+    font-family:'Playfair Display', serif;
+    font-size:34px;
+    color:#8b1019;
+    margin-bottom:35px;
+}
+
+.skill{
+    margin-bottom:25px;
+}
+
+.skill span{
+    display:block;
+    font-size:16px;
+    font-weight:600;
+    margin-bottom:10px;
+}
+
+.progress{
+    width:100%;
+    height:12px;
+    background:#e8e2de;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.fill{
+    width:0%;
+    height:100%;
+    background:#8b1019;
+    border-radius:20px;
+    display:flex;
+    align-items:center;
+    justify-content:flex-end;
+    padding-right:10px;
+    color:#fff;
+    font-size:13px;
+    font-weight:600;
+    transition:width 2s ease;
+}
+
+/*=========================================
+            PROJECTS
+=========================================*/
+
+.projects-right{
+    width:68%;
+}
+
+.projects-right h2{
+    font-family:'Playfair Display', serif;
+    font-size:34px;
+    color:#8b1019;
+    margin-bottom:30px;
+}
+
+.projects-grid{
+    display:grid;
+    grid-template-columns:repeat(2, 1fr);
+    gap:35px;
+    justify-content:center;
+}
+
+.project:last-child{
+    grid-column:1 / 3;
+    justify-self:center;
+    width:60%;
+}
+
+.project{
+    background:#fff;
+    border-radius:28px;
+    padding:18px;
+    box-shadow:0 18px 45px rgba(0,0,0,.08);
+    transition:.35s;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    cursor:pointer;
+}
+
+.project img{
+    width:90%;
+    height:auto;
+    max-height:180px;
+    object-fit:contain;
+    display:block;
+    margin:auto;
+    border-radius:16px;
+    transition:.35s;
+}
+
+.project:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,0,0,.15);
+}
+
+.project:hover img{
+    transform:scale(1.05);
+}
+
+/*=========================================
+            FOOTER
+=========================================*/
+
+footer{
+    background:#8b1019;
+    padding:30px 0;
+}
+
+footer p{
+    text-align:center;
+    color:#fff;
+    font-size:15px;
+    letter-spacing:1px;
+}
+
+/*=========================================
+            ANIMATIONS
+=========================================*/
+
+.hero-left{
+    animation:leftFade .8s ease;
+}
+
+.hero-right{
+    animation:rightFade .8s ease;
+}
+
+@keyframes leftFade{
+
+    from{
+        opacity:0;
+        transform:translateX(-40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+
+}
+
+@keyframes rightFade{
+
+    from{
+        opacity:0;
+        transform:translateX(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+
+}
+
+.card{
+
+    opacity:0;
+
+    animation:cardShow .8s forwards;
+
+}
+
+.card:nth-child(2){
+    animation-delay:.1s;
+}
+
+.card:nth-child(3){
+    animation-delay:.2s;
+}
+
+.card:nth-child(4){
+    animation-delay:.3s;
+}
+
+.card:nth-child(5){
+    animation-delay:.4s;
+}
+
+@keyframes cardShow{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*=========================================
+            HOVER
+=========================================*/
+
+.card:hover .icon{
+    transform:rotate(10deg) scale(1.08);
+}
+
+.icon{
+    transition:.3s;
+}
+
+.social i{
+    transition:.3s;
+}
+
+.btn{
+    transition:.35s;
+}
+
+.hero-right img{
+    transition:.5s;
+}
+
+.hero-right:hover img{
+    transform:scale(1.03);
+}
+
+/*=========================================
+            SCROLLBAR
+=========================================*/
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#efefef;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#8b1019;
+    border-radius:10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#a51422;
+}
+
+::selection{
+    background:#8b1019;
+    color:#fff;
+}
